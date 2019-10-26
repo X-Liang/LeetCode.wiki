@@ -8,8 +8,8 @@
 
 ### 二分问题
 #### 二分查找
-* 查找数组中是否包含某个数
-* 查找第一个大于某个数的数
+* [查找数组中是否包含某个数](https://github.com/X-Liang/LeetCode/wiki/%E4%BA%8C%E5%88%86%E7%AE%97%E6%B3%95)
+* [查找第一个大于某个数的数]()
 * 查找第一个小于某个数的数
 #### 非单调数组中查找
 * [数组峰值](https://github.com/X-Liang/LeetCode/wiki/%E6%95%B0%E7%BB%84%E4%B8%AD%E5%AF%BB%E6%89%BE%E5%B3%B0%E5%80%BC)
