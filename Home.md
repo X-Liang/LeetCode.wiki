@@ -9,8 +9,8 @@
 ### 二分问题
 #### 二分查找
 * [查找数组中是否包含某个数](https://github.com/X-Liang/LeetCode/wiki/%E4%BA%8C%E5%88%86%E7%AE%97%E6%B3%95)
-* [查找第一个大于某个数的数]()
 * [查找第一个小于某个数的数](https://github.com/X-Liang/LeetCode/wiki/%E6%9F%A5%E6%89%BE%E7%AC%AC%E4%B8%80%E4%B8%AA%E5%B0%8F%E4%BA%8E%E6%9F%90%E4%B8%AA%E6%95%B0%E7%9A%84%E6%95%B0)
+* [查找第一个大于某个数的数](https://github.com/X-Liang/LeetCode/wiki/Target-%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%87%BA%E7%8E%B0%E7%9A%84%E4%BD%8D%E7%BD%AE)
 #### 非单调数组中查找
 * [数组峰值](https://github.com/X-Liang/LeetCode/wiki/%E6%95%B0%E7%BB%84%E4%B8%AD%E5%AF%BB%E6%89%BE%E5%B3%B0%E5%80%BC)
 
